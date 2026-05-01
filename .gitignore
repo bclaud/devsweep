@@ -1,0 +1,10 @@
+# Build artifacts
+devsweep
+result
+
+# Nim cache
+nimcache/
+nimbledeps/
+
+# Generated cleanup scripts
+devsweep_clean.sh
